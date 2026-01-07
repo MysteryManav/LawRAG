@@ -1,0 +1,42 @@
+# FastAPI & Server
+fastapi
+uvicorn
+
+# Database
+sqlmodel
+psycopg2-binary
+
+# Authentication
+passlib[bcrypt]
+bcrypt==4.0.1
+python-jose[cryptography]
+python-multipart
+pydantic-settings
+
+# Storage
+minio
+
+# Document Parsing
+pypdf
+python-docx
+pdf2image
+pytesseract
+Pillow
+
+# Embeddings & Vector DB
+sentence-transformers
+qdrant-client
+fastembed
+
+# LangChain & LLM
+langchain
+langchain-core
+langchain-google-genai
+langchain-openai
+langchain-anthropic
+langchain-ollama
+langchain-text-splitters
+langgraph
+
+# Environment
+python-dotenv
